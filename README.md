@@ -7,8 +7,6 @@
 >
 > - **New Repository:** https://github.com/awayatakuma/asynct.tokyo
 > - **Live Site:** https://asynct.tokyo/
->
-> このリポジトリは廃止されアーカイブされました。ポートフォリオおよびブログは新しいリポジトリ（[awayatakuma/asynct.tokyo](https://github.com/awayatakuma/asynct.tokyo) / [https://asynct.tokyo/](https://asynct.tokyo/)）へ移行しています。
 
 ---
 
