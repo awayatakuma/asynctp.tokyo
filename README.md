@@ -1,9 +1,18 @@
-# asynctp.tokyo
+# [DEPRECATED] asynctp.tokyo
 
-Personal website built with Next.js 14 and TypeScript.
+> [!WARNING]
+> **This repository is deprecated and archived.**
+>
+> The portfolio and engineering blog have been rebuilt and moved to a new repository and domain:
+>
+> - **New Repository:** https://github.com/awayatakuma/asynct.tokyo
+> - **Live Site:** https://asynct.tokyo/
+>
+> このリポジトリは廃止されアーカイブされました。ポートフォリオおよびブログは新しいリポジトリ（[awayatakuma/asynct.tokyo](https://github.com/awayatakuma/asynct.tokyo) / [https://asynct.tokyo/](https://asynct.tokyo/)）へ移行しています。
 
-🌐 **Live Site:** https://asynctp.tokyo/  
-🔧 **Local Development:** http://localhost:3000/
+---
+
+Legacy personal website built with Next.js and TypeScript.
 
 ## Quick Start
 
